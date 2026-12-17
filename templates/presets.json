@@ -1,0 +1,703 @@
+{
+  "version": "2026.12.17-1",
+  "collections": [
+    {
+      "id": "christmas",
+      "order": 1,
+      "title": {
+        "en": "Christmas",
+        "ar": "عيد الميلاد",
+        "de": "Weihnachten",
+        "es": "Navidad",
+        "fr": "Noël",
+        "hi": "क्रिसमस",
+        "id": "Natal",
+        "ja": "クリスマス",
+        "ko": "크리스마스",
+        "pt": "Natal",
+        "ta": "கிறிஸ்துமஸ்",
+        "tr": "Noel",
+        "zh": "圣诞节"
+      }
+    },
+    {
+      "id": "new_year",
+      "order": 2,
+      "title": {
+        "en": "New Year",
+        "ar": "رأس السنة",
+        "de": "Neujahr",
+        "es": "Año Nuevo",
+        "fr": "Nouvel An",
+        "hi": "नया साल",
+        "id": "Tahun Baru",
+        "ja": "新年",
+        "ko": "새해",
+        "pt": "Ano Novo",
+        "ta": "புத்தாண்டு",
+        "tr": "Yılbaşı",
+        "zh": "新年"
+      }
+    }
+  ],
+  "templates": [
+    {
+      "id": "remote_preset_ny_warm_family_evening",
+      "minSchema": 4,
+      "photoCount": 1,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "new_year",
+        "artwork": {
+          "path": "templates/presets/new_year/warm_family_evening/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 307502
+        },
+        "thumbnail": {
+          "path": "templates/presets/new_year/warm_family_evening/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 41142
+        },
+        "cornerRadius": 0.0088
+      },
+      "slots": [
+        {
+          "left": 0.1473,
+          "top": 0.1555,
+          "width": 0.7043,
+          "height": 0.5783
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_ny_festive_blue_winter",
+      "minSchema": 4,
+      "photoCount": 2,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "new_year",
+        "artwork": {
+          "path": "templates/presets/new_year/festive_blue_winter/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 354750
+        },
+        "thumbnail": {
+          "path": "templates/presets/new_year/festive_blue_winter/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 45386
+        },
+        "cornerRadius": 0.04
+      },
+      "slots": [
+        {
+          "left": 0.0946,
+          "top": 0.0741,
+          "width": 0.552,
+          "height": 0.3302
+        },
+        {
+          "left": 0.3095,
+          "top": 0.4465,
+          "width": 0.6096,
+          "height": 0.3387
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_ny_luxurious_midnight",
+      "minSchema": 4,
+      "photoCount": 3,
+      "category": "presets",
+      "pack": "free",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "new_year",
+        "artwork": {
+          "path": "templates/presets/new_year/luxurious_midnight/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 280668
+        },
+        "thumbnail": {
+          "path": "templates/presets/new_year/luxurious_midnight/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 38276
+        },
+        "cornerRadius": 0.0439
+      },
+      "slots": [
+        {
+          "left": 0.0761,
+          "top": 0.1783,
+          "width": 0.4036,
+          "height": 0.2944
+        },
+        {
+          "left": 0.5175,
+          "top": 0.1783,
+          "width": 0.4026,
+          "height": 0.2944
+        },
+        {
+          "left": 0.1386,
+          "top": 0.5006,
+          "width": 0.718,
+          "height": 0.2886
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_ny_rose_gold_party",
+      "minSchema": 4,
+      "photoCount": 4,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "new_year",
+        "artwork": {
+          "path": "templates/presets/new_year/rose_gold_party/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 284164
+        },
+        "thumbnail": {
+          "path": "templates/presets/new_year/rose_gold_party/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 42533
+        },
+        "cornerRadius": 0.0288
+      },
+      "slots": [
+        {
+          "left": 0.1512,
+          "top": 0.0911,
+          "width": 0.345,
+          "height": 0.2879
+        },
+        {
+          "left": 0.5321,
+          "top": 0.1581,
+          "width": 0.3596,
+          "height": 0.2996
+        },
+        {
+          "left": 0.0868,
+          "top": 0.4081,
+          "width": 0.3664,
+          "height": 0.3101
+        },
+        {
+          "left": 0.493,
+          "top": 0.4876,
+          "width": 0.4143,
+          "height": 0.3153
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_ny_art_deco_gold",
+      "minSchema": 4,
+      "photoCount": 5,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "new_year",
+        "artwork": {
+          "path": "templates/presets/new_year/art_deco_gold/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 206412
+        },
+        "thumbnail": {
+          "path": "templates/presets/new_year/art_deco_gold/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 26253
+        },
+        "cornerRadius": 0.0225
+      },
+      "slots": [
+        {
+          "left": 0.0839,
+          "top": 0.1008,
+          "width": 0.3899,
+          "height": 0.2352
+        },
+        {
+          "left": 0.5262,
+          "top": 0.1008,
+          "width": 0.3899,
+          "height": 0.2352
+        },
+        {
+          "left": 0.1952,
+          "top": 0.3619,
+          "width": 0.6096,
+          "height": 0.2436
+        },
+        {
+          "left": 0.0761,
+          "top": 0.6321,
+          "width": 0.3977,
+          "height": 0.2404
+        },
+        {
+          "left": 0.5262,
+          "top": 0.6321,
+          "width": 0.3977,
+          "height": 0.2404
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_ny_luxurious_burgundy",
+      "minSchema": 4,
+      "photoCount": 6,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "new_year",
+        "artwork": {
+          "path": "templates/presets/new_year/luxurious_burgundy/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 275266
+        },
+        "thumbnail": {
+          "path": "templates/presets/new_year/luxurious_burgundy/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 37026
+        },
+        "cornerRadius": 0.02
+      },
+      "slots": [
+        {
+          "left": 0.1434,
+          "top": 0.0774,
+          "width": 0.344,
+          "height": 0.2085
+        },
+        {
+          "left": 0.5194,
+          "top": 0.1633,
+          "width": 0.3459,
+          "height": 0.2078
+        },
+        {
+          "left": 0.1386,
+          "top": 0.3098,
+          "width": 0.3459,
+          "height": 0.2072
+        },
+        {
+          "left": 0.5194,
+          "top": 0.3958,
+          "width": 0.3459,
+          "height": 0.2065
+        },
+        {
+          "left": 0.1356,
+          "top": 0.5409,
+          "width": 0.3489,
+          "height": 0.2098
+        },
+        {
+          "left": 0.5194,
+          "top": 0.6269,
+          "width": 0.3469,
+          "height": 0.2085
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_ny_festive_fireworks",
+      "minSchema": 4,
+      "photoCount": 7,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "new_year",
+        "artwork": {
+          "path": "templates/presets/new_year/festive_fireworks/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 254898
+        },
+        "thumbnail": {
+          "path": "templates/presets/new_year/festive_fireworks/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 40317
+        },
+        "cornerRadius": 0.0244
+      },
+      "slots": [
+        {
+          "left": 0.118,
+          "top": 0.1288,
+          "width": 0.3371,
+          "height": 0.2176
+        },
+        {
+          "left": 0.5448,
+          "top": 0.1295,
+          "width": 0.3371,
+          "height": 0.217
+        },
+        {
+          "left": 0.3466,
+          "top": 0.3723,
+          "width": 0.3069,
+          "height": 0.279
+        },
+        {
+          "left": 0.0331,
+          "top": 0.3873,
+          "width": 0.2776,
+          "height": 0.2313
+        },
+        {
+          "left": 0.6884,
+          "top": 0.3873,
+          "width": 0.2795,
+          "height": 0.2313
+        },
+        {
+          "left": 0.0614,
+          "top": 0.6523,
+          "width": 0.2981,
+          "height": 0.1948
+        },
+        {
+          "left": 0.6405,
+          "top": 0.6523,
+          "width": 0.2981,
+          "height": 0.1948
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_xm_red_gold_wreath",
+      "minSchema": 4,
+      "photoCount": 1,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "christmas",
+        "artwork": {
+          "path": "templates/presets/christmas/red_gold_wreath/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 323342
+        },
+        "thumbnail": {
+          "path": "templates/presets/christmas/red_gold_wreath/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 36377
+        },
+        "cornerRadius": 0.0244
+      },
+      "slots": [
+        {
+          "left": 0.1815,
+          "top": 0.1868,
+          "width": 0.637,
+          "height": 0.5998
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_xm_snowy_cabin_night",
+      "minSchema": 4,
+      "photoCount": 2,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "christmas",
+        "artwork": {
+          "path": "templates/presets/christmas/snowy_cabin_night/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 438452
+        },
+        "thumbnail": {
+          "path": "templates/presets/christmas/snowy_cabin_night/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 50722
+        },
+        "cornerRadius": 0.0269
+      },
+      "slots": [
+        {
+          "left": 0.0614,
+          "top": 0.1913,
+          "width": 0.4026,
+          "height": 0.4168
+        },
+        {
+          "left": 0.537,
+          "top": 0.1913,
+          "width": 0.4026,
+          "height": 0.4168
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_xm_gingerbread_candy_land",
+      "minSchema": 4,
+      "photoCount": 3,
+      "category": "presets",
+      "pack": "free",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "christmas",
+        "artwork": {
+          "path": "templates/presets/christmas/gingerbread_candy_land/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 284578
+        },
+        "thumbnail": {
+          "path": "templates/presets/christmas/gingerbread_candy_land/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 40858
+        },
+        "cornerRadius": 0.0264
+      },
+      "slots": [
+        {
+          "left": 0.1307,
+          "top": 0.1191,
+          "width": 0.7336,
+          "height": 0.2651
+        },
+        {
+          "left": 0.119,
+          "top": 0.4133,
+          "width": 0.3577,
+          "height": 0.3009
+        },
+        {
+          "left": 0.5204,
+          "top": 0.4133,
+          "width": 0.3567,
+          "height": 0.3009
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_xm_nordic_cosy",
+      "minSchema": 4,
+      "photoCount": 4,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "christmas",
+        "artwork": {
+          "path": "templates/presets/christmas/nordic_cosy/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 387810
+        },
+        "thumbnail": {
+          "path": "templates/presets/christmas/nordic_cosy/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 40357
+        },
+        "cornerRadius": 0.0171
+      },
+      "slots": [
+        {
+          "left": 0.5555,
+          "top": 0.1464,
+          "width": 0.4006,
+          "height": 0.1909
+        },
+        {
+          "left": 0.0458,
+          "top": 0.1796,
+          "width": 0.4621,
+          "height": 0.5522
+        },
+        {
+          "left": 0.5555,
+          "top": 0.3678,
+          "width": 0.4006,
+          "height": 0.1909
+        },
+        {
+          "left": 0.5555,
+          "top": 0.5891,
+          "width": 0.4006,
+          "height": 0.1922
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_xm_santa_and_snowman",
+      "minSchema": 4,
+      "photoCount": 5,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "christmas",
+        "artwork": {
+          "path": "templates/presets/christmas/santa_and_snowman/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 358320
+        },
+        "thumbnail": {
+          "path": "templates/presets/christmas/santa_and_snowman/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 47881
+        },
+        "cornerRadius": 0.0
+      },
+      "slots": [
+        {
+          "left": 0.0243,
+          "top": 0.2083,
+          "width": 0.2434,
+          "height": 0.1968
+        },
+        {
+          "left": 0.2899,
+          "top": 0.2278,
+          "width": 0.4182,
+          "height": 0.4598
+        },
+        {
+          "left": 0.7284,
+          "top": 0.2102,
+          "width": 0.2483,
+          "height": 0.1974
+        },
+        {
+          "left": 0.0262,
+          "top": 0.4342,
+          "width": 0.2434,
+          "height": 0.202
+        },
+        {
+          "left": 0.7274,
+          "top": 0.4355,
+          "width": 0.2483,
+          "height": 0.202
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_xm_fairy_light_polaroids",
+      "minSchema": 4,
+      "photoCount": 6,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-17",
+      "preset": {
+        "collection": "christmas",
+        "artwork": {
+          "path": "templates/presets/christmas/fairy_light_polaroids/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 312318
+        },
+        "thumbnail": {
+          "path": "templates/presets/christmas/fairy_light_polaroids/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 42763
+        },
+        "cornerRadius": 0.02
+      },
+      "slots": [
+        {
+          "left": 0.1083,
+          "top": 0.162,
+          "width": 0.3547,
+          "height": 0.1688
+        },
+        {
+          "left": 0.5331,
+          "top": 0.162,
+          "width": 0.3528,
+          "height": 0.1675
+        },
+        {
+          "left": 0.1141,
+          "top": 0.4068,
+          "width": 0.3528,
+          "height": 0.1668
+        },
+        {
+          "left": 0.5302,
+          "top": 0.4036,
+          "width": 0.3567,
+          "height": 0.1694
+        },
+        {
+          "left": 0.1122,
+          "top": 0.6477,
+          "width": 0.3538,
+          "height": 0.1668
+        },
+        {
+          "left": 0.5311,
+          "top": 0.6471,
+          "width": 0.3538,
+          "height": 0.1668
+        }
+      ]
+    }
+  ]
+}
