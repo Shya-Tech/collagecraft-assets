@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.17-1",
+  "version": "2026.12.19-1",
   "collections": [
     {
       "id": "christmas",
@@ -406,6 +406,58 @@
       ]
     },
     {
+      "id": "remote_preset_ny_champagne_pearl",
+      "minSchema": 4,
+      "photoCount": 4,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-19",
+      "preset": {
+        "collection": "new_year",
+        "artwork": {
+          "path": "templates/presets/new_year/champagne_pearl/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 204416
+        },
+        "thumbnail": {
+          "path": "templates/presets/new_year/champagne_pearl/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 30444
+        },
+        "cornerRadius": 0.0215
+      },
+      "slots": [
+        {
+          "left": 0.1239,
+          "top": 0.1308,
+          "width": 0.7522,
+          "height": 0.297
+        },
+        {
+          "left": 0.0272,
+          "top": 0.4719,
+          "width": 0.2952,
+          "height": 0.258
+        },
+        {
+          "left": 0.3514,
+          "top": 0.4713,
+          "width": 0.2981,
+          "height": 0.2586
+        },
+        {
+          "left": 0.6776,
+          "top": 0.4719,
+          "width": 0.2961,
+          "height": 0.258
+        }
+      ]
+    },
+    {
       "id": "remote_preset_xm_red_gold_wreath",
       "minSchema": 4,
       "photoCount": 1,
@@ -696,6 +748,52 @@
           "top": 0.6471,
           "width": 0.3538,
           "height": 0.1668
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_xm_star_lanterns",
+      "minSchema": 4,
+      "photoCount": 3,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-19",
+      "preset": {
+        "collection": "christmas",
+        "artwork": {
+          "path": "templates/presets/christmas/star_lanterns/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 300084
+        },
+        "thumbnail": {
+          "path": "templates/presets/christmas/star_lanterns/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 36826
+        },
+        "cornerRadius": 0.0449
+      },
+      "slots": [
+        {
+          "left": 0.0712,
+          "top": 0.1659,
+          "width": 0.4045,
+          "height": 0.3009
+        },
+        {
+          "left": 0.5243,
+          "top": 0.1659,
+          "width": 0.4045,
+          "height": 0.3009
+        },
+        {
+          "left": 0.0927,
+          "top": 0.5051,
+          "width": 0.8127,
+          "height": 0.2795
         }
       ]
     }
