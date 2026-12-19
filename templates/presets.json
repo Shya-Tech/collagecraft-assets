@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.19-1",
+  "version": "2026.12.19-2",
   "collections": [
     {
       "id": "christmas",
@@ -37,6 +37,25 @@
         "ta": "புத்தாண்டு",
         "tr": "Yılbaşı",
         "zh": "新年"
+      }
+    },
+    {
+      "id": "calendar_2027",
+      "order": 3,
+      "title": {
+        "en": "2027 Calendar",
+        "ar": "تقويم 2027",
+        "de": "Kalender 2027",
+        "es": "Calendario 2027",
+        "fr": "Calendrier 2027",
+        "hi": "कैलेंडर 2027",
+        "id": "Kalender 2027",
+        "ja": "2027年カレンダー",
+        "ko": "2027 달력",
+        "pt": "Calendário 2027",
+        "ta": "2027 நாட்காட்டி",
+        "tr": "2027 Takvimi",
+        "zh": "2027年日历"
       }
     }
   ],
@@ -794,6 +813,276 @@
           "top": 0.5051,
           "width": 0.8127,
           "height": 0.2795
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_cal27_pink_heart",
+      "minSchema": 4,
+      "photoCount": 1,
+      "category": "presets",
+      "pack": "free",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-19",
+      "preset": {
+        "collection": "calendar_2027",
+        "artwork": {
+          "path": "templates/presets/calendar_2027/pink_heart/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 151930
+        },
+        "thumbnail": {
+          "path": "templates/presets/calendar_2027/pink_heart/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 23149
+        },
+        "cornerRadius": 0
+      },
+      "slots": [
+        {
+          "left": 0.0682,
+          "top": 0.0442,
+          "width": 0.8547,
+          "height": 0.4409
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_cal27_pastel_polaroids",
+      "minSchema": 4,
+      "photoCount": 3,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-19",
+      "preset": {
+        "collection": "calendar_2027",
+        "artwork": {
+          "path": "templates/presets/calendar_2027/pastel_polaroids/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 172972
+        },
+        "thumbnail": {
+          "path": "templates/presets/calendar_2027/pastel_polaroids/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 21257
+        },
+        "cornerRadius": 0
+      },
+      "slots": [
+        {
+          "left": 0.5868,
+          "top": 0.0709,
+          "width": 0.342,
+          "height": 0.1916
+        },
+        {
+          "left": 0.0731,
+          "top": 0.0898,
+          "width": 0.4739,
+          "height": 0.3895
+        },
+        {
+          "left": 0.5897,
+          "top": 0.3033,
+          "width": 0.342,
+          "height": 0.1896
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_cal27_honeycomb",
+      "minSchema": 4,
+      "photoCount": 7,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-19",
+      "preset": {
+        "collection": "calendar_2027",
+        "artwork": {
+          "path": "templates/presets/calendar_2027/honeycomb/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 97314
+        },
+        "thumbnail": {
+          "path": "templates/presets/calendar_2027/honeycomb/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 10938
+        },
+        "cornerRadius": 0
+      },
+      "slots": [
+        {
+          "left": 0.0185,
+          "top": 0.0319,
+          "width": 0.2365,
+          "height": 0.1814
+        },
+        {
+          "left": 0.2607,
+          "top": 0.0319,
+          "width": 0.2365,
+          "height": 0.1814
+        },
+        {
+          "left": 0.5029,
+          "top": 0.0319,
+          "width": 0.2365,
+          "height": 0.1814
+        },
+        {
+          "left": 0.745,
+          "top": 0.0319,
+          "width": 0.2365,
+          "height": 0.1814
+        },
+        {
+          "left": 0.1396,
+          "top": 0.2171,
+          "width": 0.2365,
+          "height": 0.1814
+        },
+        {
+          "left": 0.3818,
+          "top": 0.2171,
+          "width": 0.2365,
+          "height": 0.1814
+        },
+        {
+          "left": 0.624,
+          "top": 0.2171,
+          "width": 0.2365,
+          "height": 0.1814
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_cal27_heart_cascade",
+      "minSchema": 4,
+      "photoCount": 1,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-19",
+      "preset": {
+        "collection": "calendar_2027",
+        "artwork": {
+          "path": "templates/presets/calendar_2027/heart_cascade/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 150608
+        },
+        "thumbnail": {
+          "path": "templates/presets/calendar_2027/heart_cascade/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 20621
+        },
+        "cornerRadius": 0
+      },
+      "slots": [
+        {
+          "left": 0.0917,
+          "top": 0.0494,
+          "width": 0.7971,
+          "height": 0.4396
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_cal27_watercolour_polaroids",
+      "minSchema": 4,
+      "photoCount": 4,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-19",
+      "preset": {
+        "collection": "calendar_2027",
+        "artwork": {
+          "path": "templates/presets/calendar_2027/watercolour_polaroids/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 215246
+        },
+        "thumbnail": {
+          "path": "templates/presets/calendar_2027/watercolour_polaroids/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 23071
+        },
+        "cornerRadius": 0
+      },
+      "slots": [
+        {
+          "left": 0.2196,
+          "top": 0.0631,
+          "width": 0.2991,
+          "height": 0.1766
+        },
+        {
+          "left": 0.5673,
+          "top": 0.0501,
+          "width": 0.3118,
+          "height": 0.1831
+        },
+        {
+          "left": 0.0673,
+          "top": 0.3033,
+          "width": 0.3108,
+          "height": 0.1785
+        },
+        {
+          "left": 0.4257,
+          "top": 0.2929,
+          "width": 0.3088,
+          "height": 0.1798
+        }
+      ]
+    },
+    {
+      "id": "remote_preset_cal27_glossy_wave",
+      "minSchema": 4,
+      "photoCount": 1,
+      "category": "presets",
+      "pack": "presets",
+      "aspectRatio": 0.6666666667,
+      "isNew": true,
+      "addedDate": "2026-12-19",
+      "preset": {
+        "collection": "calendar_2027",
+        "artwork": {
+          "path": "templates/presets/calendar_2027/glossy_wave/artwork.webp",
+          "width": 1024,
+          "height": 1536,
+          "bytes": 100146
+        },
+        "thumbnail": {
+          "path": "templates/presets/calendar_2027/glossy_wave/thumb.png",
+          "width": 256,
+          "height": 384,
+          "bytes": 16438
+        },
+        "cornerRadius": 0
+      },
+      "slots": [
+        {
+          "left": 0,
+          "top": 0,
+          "width": 1,
+          "height": 0.4891
         }
       ]
     }
